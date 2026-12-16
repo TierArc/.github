@@ -3,7 +3,7 @@
 
 **Software development and blockchain technology.**
 
-**TIERARC fair-launch target · December 15, 2026 at 4 p.m. Arizona time (23:00 UTC).** [Launch information](https://tierarc.com/token-basket)
+**TIERARC is live on BNB Smart Chain.** [Buy & Redeem](https://tierarc.com/basket) · [Verify the official contract](https://tierarc.com/listings)
 
 
 TierArc, LLC is a software development and publishing company with blockchain expertise. We build Windows applications and develop blockchain technology.
@@ -17,16 +17,15 @@ StockBot is available on [Microsoft Store](https://apps.microsoft.com/detail/9MX
 
 A payment method is required. After the free month, the subscription renews automatically at the Microsoft checkout price unless canceled before the trial ends. The US base renewal price is $18.99/month; regional pricing and taxes may differ. Microsoft determines eligibility and the exact expiry date. [Trial details and renewal terms](https://tierarc.com/stockbot#stockbot-trial).
 
-CryptoBot remains in development and coming soon. Website crypto purchases remain separate and unavailable. Explore the [software storefront](https://tierarc.com/software) and [software guides](https://tierarc.com/learn).
+CryptoBot remains in testing. Public Website Edition software checkout is currently unavailable. Explore the [software storefront](https://tierarc.com/software) and [software guides](https://tierarc.com/learn).
 
 ## TierArc Crypto Basket
 
-TIERARC gives holders a proportional share of a vault designed for ten assets on BNB Smart Chain. Mainnet contracts have been staged. Public purchases await launch activation. There is no presale or ICO, and the target remains subject to final readiness checks.
+TIERARC represents a proportional share of a ten-asset basket on BNB Smart Chain. You can buy or redeem directly through the TierArc Basket, or try the walkthrough without connecting a wallet.
 
-- **Fair-launch target:** December 15, 2026 at 4 p.m. Arizona time (23:00 UTC)
 - **Network:** BNB Smart Chain (chain 56)
 - **TIERARC contract:** [`0x23a0f99B8CDe370Ec256123a2EBF03f08BAF8D25`](https://bscscan.com/token/0x23a0f99B8CDe370Ec256123a2EBF03f08BAF8D25)
-- [How the basket works and how to verify it](https://tierarc.com/token-basket) · [Contract addresses](https://tierarc.com/contracts) · [Verified directory profiles](https://tierarc.com/listings)
+- [Practice Without a Wallet](https://tierarc.com/basket#practice) · [Contract addresses](https://tierarc.com/contracts) · [Trust & Safety](https://tierarc.com/trust-safety)
 
 Software licenses and participation in the TierArc Crypto Basket are separate.
 
@@ -40,7 +39,7 @@ Explore TierArc's educational guide to [crypto basket protocol fundamentals](htt
 
 
 - [Website](https://tierarc.com)
-- [Launch guide](https://tierarc.com/token-basket)
+- [TierArc Basket](https://tierarc.com/basket)
 - [Learn](https://tierarc.com/learn)
 - [Whitepaper](https://tierarc.com/whitepaper)
 - [X](https://x.com/TierArcLLC)
@@ -57,5 +56,5 @@ Explore TierArc's educational guide to [crypto basket protocol fundamentals](htt
 ## Build in public
 
 
-This organization will host TierArc's public engineering work, documentation, and testnet updates as they become available.
+Follow TierArc's public engineering work and [project updates](https://tierarc.com/changelog).
 
